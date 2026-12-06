@@ -225,7 +225,8 @@ h1, h2, h3 { color: var(--title); line-height: 1.2; margin: 0; }
 .tech { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px; }
 .tech span { padding: 3px 12px; font-size: 13.5px; background: var(--t1); color: var(--t1-text); box-shadow: 2px 2px 0 var(--ink); }
 .links { display: flex; gap: 10px; }
-.more { align-items: center; justify-content: center; text-align: center; text-decoration: none; background: var(--hero); }
+.more { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: center; gap: 16px; padding: 18px 24px; text-align: center; text-decoration: none; background: var(--hero); }
+.more .ring.big { width: 40px; height: 40px; border-width: 3px; box-shadow: inset 0 0 0 4px var(--navy), inset 0 0 0 9.5px var(--glow); }
 .more p { color: var(--muted); }
 
 /* open source cards (filled by script.js) */
