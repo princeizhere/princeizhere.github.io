@@ -219,6 +219,7 @@ h1, h2, h3 { color: var(--title); line-height: 1.2; margin: 0; }
 .project-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
 .project h3 { font-size: 22px; font-weight: 900; }
 .project p { margin: 0; }
+.project .role { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 14.5px; color: var(--title); margin-top: -4px; }
 .project ul { margin: 0; padding-left: 20px; }
 .project li { margin: 3px 0; }
 .project li::marker { color: var(--glow); }
