@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prince Kumar · AI agents, LLM evaluation, ML systems</title>
+  <meta name="description" content="Prince Kumar, Computer Science student at BITS Pilani. LLM agents, agent benchmarks, RAG and backend systems, plus open-source fixes in React Native, Feast and go-redis.">
+  <meta property="og:title" content="Prince Kumar · AI agents, LLM evaluation, ML systems">
+  <meta property="og:description" content="Projects, open-source contributions and contact.">
+  <meta property="og:image" content="https://princeizhere.github.io/assets/avatar.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/avatar.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,500;0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // pick the theme before the page paints, so it does not flash
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Prince Kumar, back to top">
+        <span class="ring" aria-hidden="true"></span>
+        <span>Prince Kumar</span>
+      </a>
+      <nav aria-label="Sections">
+        <a href="#projects">Projects</a>
+        <a href="#open-source">Open source</a>
+        <a href="#toolbox">Toolbox</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme" id="theme" type="button" aria-label="Switch between light and dark theme">
+        <span class="sun" aria-hidden="true">☀</span><span class="moon" aria-hidden="true">☾</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero wrap" id="top">
+      <div class="hero-card box">
+        <div class="hero-text">
+          <p class="status"><span class="dot" aria-hidden="true"></span>Open to research internships</p>
+          <h1 class="name">Prince Kumar</h1>
+          <p class="areas">
+            <span>AI agents</span><span class="ring sm" aria-hidden="true"></span>
+            <span>LLM evaluation</span><span class="ring sm" aria-hidden="true"></span>
+            <span>ML systems</span>
+          </p>
+          <p class="lede">
+            Computer Science student at BITS Pilani. I build LLM agents, the benchmarks that test them,
+            and the backend systems around them. I also find and fix bugs in open-source projects such as
+            React Native, Feast and go-redis.
+          </p>
+          <div class="chips">
+            <span class="chip">CS @ BITS Pilani</span>
+            <span class="chip glow">Meta PyTorch OpenEnv finalist</span>
+            <span class="chip skin"><span data-merged>7</span>&nbsp;merged OSS PRs</span>
+          </div>
+          <div class="actions">
+            <a class="btn glow" href="#projects">See projects</a>
+            <a class="btn skin" href="https://github.com/princeizhere" target="_blank" rel="noopener">GitHub ↗</a>
+            <a class="btn plain" href="mailto:princekumar05.work@gmail.com">Email me</a>
+          </div>
+        </div>
+
+        <div class="orbit" aria-hidden="true">
+          <div class="orbit-path"></div>
+          <span class="step s1">perceive</span>
+          <span class="step s2">decide</span>
+          <span class="step s3">act</span>
+          <span class="step s4">observe</span>
+          <div class="avatar"><img src="assets/avatar.jpg" alt="" width="240" height="240"></div>
+        </div>
+
+        <p class="bubble">How do we know an AI system is actually reliable, and not just lucky?</p>
+      </div>
+    </section>
+
+    <!-- Numbers -->
+    <section class="wrap stats" aria-label="Highlights">
+      <div class="stat box"><strong data-merged>7</strong><span>merged pull requests</span></div>
+      <div class="stat box"><strong data-review>8</strong><span>pull requests in review</span></div>
+      <div class="stat box"><strong data-projects>6</strong><span>open-source projects</span></div>
+      <div class="stat box"><strong>Top 800</strong><span>of 31,000+ teams, OpenEnv hackathon</span></div>
+    </section>
+
+    <!-- Projects -->
+    <section class="wrap section" id="projects">
+      <h2 class="heading"><span class="ring" aria-hidden="true"></span>Projects</h2>
+      <div class="grid projects">
+
+        <article class="project box">
+          <div class="project-top">
+            <h3>Email Triage Eval Env</h3>
+            <span class="tag glow">Hackathon finalist</span>
+          </div>
+          <p>A stateful benchmark that tests LLM agents on email triage, built for the Meta PyTorch OpenEnv Hackathon.</p>
+          <ul>
+            <li>SLA deadlines, so the right action depends on time</li>
+            <li>Prompt-injection traps hidden in emails</li>
+            <li>Confidence calibration scored with the Brier score, over multiple seeds</li>
+          </ul>
+          <div class="tech"><span>Python</span><span>OpenEnv</span><span>Docker</span><span>HF Spaces</span></div>
+          <div class="links"><a class="btn sm plain" href="https://github.com/princeizhere/-openenv_v2" target="_blank" rel="noopener">Code ↗</a></div>
+        </article>
+
+        <article class="project box">
+          <div class="project-top">
+            <h3>Website Automation Agent</h3>
+            <span class="tag glow">LLM agent</span>
+          </div>
+          <p>A browser agent that runs a perceive, decide, act, observe loop to complete tasks on real websites.</p>
+          <ul>
+            <li>No hard-coded selectors: the model reads the page each step</li>
+            <li>Swappable LLM backends (Gemini, Groq)</li>
+            <li>A full trace of every run for debugging</li>
+          </ul>
+          <div class="tech"><span>TypeScript</span><span>Playwright</span><span>Gemini</span><span>Groq</span></div>
+          <div class="links"><a class="btn sm plain" href="https://github.com/princeizhere/Website_Automation_Agent" target="_blank" rel="noopener">Code ↗</a></div>
+        </article>
+
+        <article class="project box">
+          <div class="project-top">
+            <h3>NotebookRAG</h3>
+            <span class="tag glow">Live demo</span>
+          </div>
+          <p>Ask questions about your PDFs. Every answer links back to the exact passage it came from.</p>
+          <ul>
+            <li>Extracts PDF and TXT content and stores embeddings in Qdrant</li>
+            <li>Retrieves the relevant passages for each question</li>
+            <li>Grounded answers with clickable source excerpts</li>
+          </ul>
+          <div class="tech"><span>Next.js</span><span>OpenAI</span><span>Qdrant</span><span>RAG</span></div>
+          <div class="links">
+            <a class="btn sm glow" href="https://note-book-llm-rag-tau.vercel.app" target="_blank" rel="noopener">Live demo ↗</a>
+            <a class="btn sm plain" href="https://github.com/princeizhere/NoteBookLM_RAG" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </article>
+
+        <article class="project box">
+          <div class="project-top">
+            <h3>HelpDesk</h3>
+            <span class="tag glow">DevSecOps</span>
+          </div>
+          <p>A support-ticketing app shipped through a full DevSecOps pipeline, from commit to a Kubernetes cluster on AWS.</p>
+          <ul>
+            <li>CI in GitHub Actions with Trivy security scans, images pushed to GHCR</li>
+            <li>Terraform for the AWS VPC and EKS cluster, deployed with Helm</li>
+            <li>Monitoring with Prometheus and Grafana</li>
+          </ul>
+          <div class="tech"><span>FastAPI</span><span>React</span><span>Terraform</span><span>AWS EKS</span></div>
+          <div class="links"><a class="btn sm plain" href="https://github.com/princeizhere/Helpdesk" target="_blank" rel="noopener">Code ↗</a></div>
+        </article>
+
+        <article class="project box">
+          <div class="project-top">
+            <h3>Search Typeahead</h3>
+            <span class="tag glow">System design</span>
+          </div>
+          <p>A search-as-you-type service designed for scale, with trending suggestions that favour recent searches.</p>
+          <ul>
+            <li>Prefix search with recency-aware trending</li>
+            <li>Redis cache partitioned with consistent hashing, batched database writes</li>
+            <li>Load-test setup with 500K synthetic search events</li>
+          </ul>
+          <div class="tech"><span>Node.js</span><span>PostgreSQL</span><span>Redis</span><span>Docker</span></div>
+          <div class="links"><a class="btn sm plain" href="https://github.com/princeizhere/HLD_Search_Typeahead" target="_blank" rel="noopener">Code ↗</a></div>
+        </article>
+
+        <a class="project box more" href="https://github.com/princeizhere?tab=repositories" target="_blank" rel="noopener">
+          <span class="ring big" aria-hidden="true"></span>
+          <h3>More on GitHub ↗</h3>
+          <p>Smaller projects and experiments live in my repositories.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Open source -->
+    <section class="wrap section" id="open-source">
+      <h2 class="heading"><span class="ring" aria-hidden="true"></span>Open source</h2>
+      <p class="intro">
+        I look for real bugs, reproduce them, and send small, focused fixes.
+        <span class="key"><span class="pill skin">merged</span><span class="pill plain">in review</span></span>
+      </p>
+      <div class="grid oss" id="oss">
+        <noscript><p>Turn on JavaScript to load my pull requests, or see them on <a href="https://github.com/pulls?q=is%3Apr+author%3Aprinceizhere">GitHub</a>.</p></noscript>
+      </div>
+      <p class="also">Also reported: <a class="pill navy" href="https://github.com/JdeRobot/PerceptionMetrics/issues/696" target="_blank" rel="noopener">JdeRobot PerceptionMetrics #696 ↗</a></p>
+    </section>
+
+    <!-- Toolbox -->
+    <section class="wrap section" id="toolbox">
+      <h2 class="heading"><span class="ring" aria-hidden="true"></span>Toolbox</h2>
+      <div class="toolbox box">
+        <div class="row"><h3>Languages</h3><div class="pills t1"><span>Python</span><span>TypeScript</span><span>Java</span><span>Go</span><span>SQL</span></div></div>
+        <div class="row"><h3>Frameworks</h3><div class="pills t2"><span>FastAPI</span><span>Node.js</span><span>Express</span><span>Spring Boot</span><span>Next.js</span><span>React</span></div></div>
+        <div class="row"><h3>Data and infra</h3><div class="pills t3"><span>PostgreSQL</span><span>Redis</span><span>MySQL</span><span>MongoDB</span><span>Docker</span><span>Kubernetes</span><span>AWS</span><span>Terraform</span><span>GitHub Actions</span><span>Prometheus</span><span>Grafana</span></div></div>
+        <div class="row"><h3>AI</h3><div class="pills t4"><span>LLM APIs</span><span>Function calling</span><span>Agent loops</span><span>RAG</span><span>Embeddings</span><span>Agent evaluation</span><span>Qdrant</span><span>ChromaDB</span></div></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="wrap section" id="about">
+      <h2 class="heading"><span class="ring" aria-hidden="true"></span>About</h2>
+      <div class="grid about">
+        <div class="box card">
+          <span class="tag skin">Education</span>
+          <h3>BITS Pilani</h3>
+          <p>B.Sc. in Computer Science, 2024 to 2027</p>
+          <p class="muted">CGPA 8.41 / 10</p>
+        </div>
+        <div class="box card">
+          <span class="tag glow">Achievement</span>
+          <h3>Finalist, Meta PyTorch OpenEnv Hackathon</h3>
+          <p>April 2026. Placed in the top 800 of 31,000+ teams and presented an OpenEnv-based solution at the Bangalore finale.</p>
+        </div>
+        <div class="box card">
+          <span class="tag plain">What I care about</span>
+          <h3>Reliable AI systems</h3>
+          <p>Testing agents under real conditions: deadlines, adversarial inputs and calibrated confidence, not just a single lucky run.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="wrap section" id="contact">
+      <h2 class="heading"><span class="ring" aria-hidden="true"></span>Contact</h2>
+      <div class="contact box">
+        <p class="contact-line">Open to research internships and collaborations on AI evaluation and ML systems.</p>
+        <div class="actions">
+          <a class="btn glow" href="mailto:princekumar05.work@gmail.com">princekumar05.work@gmail.com</a>
+          <a class="btn skin" href="https://www.linkedin.com/in/princeizhere/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn plain" href="https://github.com/princeizhere" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>© <span id="year">2026</span> Prince Kumar</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
